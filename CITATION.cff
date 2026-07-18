@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the working paper."
+title: "Hybrid Modeling for Improved Crop Yield Estimation"
+type: software
+authors:
+  - family-names: Tahmid
+    given-names: Muhammad Taky
+  - family-names: Rising
+    given-names: James
+  - family-names: Cane
+    given-names: Mark
+year: 2026
+license: MIT
+repository-code: "https://github.com/takyurp09/hybrid-crop-yield-modeling"

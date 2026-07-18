@@ -1,0 +1,14 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+data/raw/
+data/processed/
+*.rds
+*.RData
+*.nc
+*.tif
+*.shp
+*.dbf
+*.shx
+*.prj
